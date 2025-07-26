@@ -62,7 +62,7 @@ We can only call something ***"done"*** when:
 ### Making the loyalty system work properly
 - Points display correctly for **everyone** (no exceptions!)
 - **70%** of active users check their dashboard weekly
-- App crashes **less than 0.5%** of the time
+- At least 99.5% of users experience no crashes
 
 ---
 
